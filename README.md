@@ -6,9 +6,9 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=codic-yeeshu&label=Profile%20views&color=0e75b6&style=flat" alt="codic-yeeshu" /> </p>
 
 
-- 🌱 Full Stack
+- Full Stack
 
-- 📫 How to reach me **workwithyeeshu@gmail.com**
+- How to reach me **workwithyeeshu@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
